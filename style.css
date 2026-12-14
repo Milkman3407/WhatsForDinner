@@ -28,7 +28,7 @@ button:focus-visible,input:focus-visible{outline:3px solid #176057;outline-offse
 button:enabled:hover{text-decoration:underline;text-underline-offset:4px}
 [hidden]{display:none!important}
 .symbols{position:absolute;width:0;height:0}
-button svg,.decor svg,h1 svg{width:1.25em;height:1.25em;stroke:currentColor;fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.outline svg,.primary svg,#again svg,.decor svg,h1 svg{width:1.25em;height:1.25em;stroke:currentColor;fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
 header{display:flex;align-items:center;justify-content:space-between;padding:clamp(16px,3vh,32px) 4vw 0}
 .brand{display:flex;align-items:center;gap:.32em;font:850 clamp(21px,2vw,30px) var(--serif);letter-spacing:-.055em}
 .brand img{width:1.65em;transform:rotate(-10deg)}
@@ -45,8 +45,17 @@ h1 span,h1 svg{color:var(--red)}
 h1 svg{width:.55em;height:.8em;margin:0 .26em;transform:rotate(-7deg)}
 h1 svg:last-child{transform:scaleX(-1) rotate(-7deg)}
 #intro{font-size:clamp(16px,2.2svh,21px);margin:9px 0 0;color:#674536}
-.stage{width:min(77vw,clamp(340px,calc(64svh - 42px),540px));position:relative;margin:clamp(6px,1.6svh,20px) 0 clamp(16px,2.5svh,28px)}
-#wheel{width:100%;aspect-ratio:1}
+.stage{width:min(77vw,clamp(340px,calc(66svh - 10px),540px));position:relative;margin:clamp(6px,1.6svh,20px) 0 clamp(16px,2.5svh,28px)}
+#go{display:block;width:100%;position:relative;border-radius:50%;transition:transform .15s}
+#go:enabled:hover{text-decoration:none}
+#go:enabled:active{transform:scale(.98)}
+#go svg{display:block;width:100%;height:100%}
+#wheel{display:block;width:100%;aspect-ratio:1}
+#spinLabel{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#go.no-meals #wheel{visibility:hidden}
+#go.no-meals #spinLabel{inset:50% auto auto 50%;transform:translate(-50%,-50%);width:max-content;height:auto;clip-path:none;background:var(--red);color:white;border-radius:30px;padding:14px 24px}
+@media(prefers-reduced-motion:reduce){#go{transition:none}}
+@media(hover:hover){#go:enabled:hover{transform:scale(1.015)}}
 .decor{position:absolute;inset:0;pointer-events:none}
 .decor>*{position:absolute}
 .decor img:first-child{width:16%;left:-21%;top:25%;transform:rotate(-53deg)}
@@ -56,8 +65,6 @@ h1 svg:last-child{transform:scaleX(-1) rotate(-7deg)}
 .decor svg:nth-child(4){left:-18%;bottom:28%;width:3.6%}
 .decor svg:nth-child(5){right:-9%;top:19%}
 .decor svg:nth-child(6){right:-16%;top:26%;width:3.6%}
-#go{font-size:clamp(20px,2.6svh,25px);height:clamp(56px,7.4svh,68px);width:min(320px,74vw);letter-spacing:-.025em}
-#go:disabled{background:#a74334}
 #count{margin-top:9px;font-size:16px;color:#735143;font-weight:600}
 #count:enabled::before{content:'';width:8px;height:8px;border-radius:50%;background:#6b8848}
 body:has(dialog[open]){overflow:hidden}
@@ -116,5 +123,48 @@ h2{font:800 34px/1.15 var(--serif);letter-spacing:-.045em;overflow-wrap:anywhere
 @media(max-width:365px){
   .brand{font-size:18px}
   .outline{font-size:13px;padding:0 9px}
-  #go{padding:0 12px}
+}
+
+nav,.range,#weekActions,#tabs{display:flex;align-items:center;gap:12px}
+#week{background:#fcd578}
+#week:hover{background:#ffdf95}
+#make{margin-top:12px;color:#a32b1c}
+.actions{flex-direction:row;flex-wrap:wrap;justify-content:center;margin:18px 0;gap:10px 18px}
+#add,#more{padding:0 18px;min-height:48px;font-size:17px}
+#again{font-size:16px}
+body:has(#planner[open]) :is(#recipe,#cookbook){visibility:hidden}
+#planner h2{padding-right:32px}
+.range{justify-content:space-between;margin:10px 0}
+.range button{font-size:30px;width:44px;border-radius:50%}
+.range button:hover{background:#f5e8cd;text-decoration:none}
+#tabs{background:#f4e7cb;border-radius:30px;padding:4px;gap:0}
+#tabs button{flex:1;border-radius:30px}
+#tabs [aria-pressed=true]{background:#fffdf6;box-shadow:0 1px 3px #40251e50}
+#weekStatus{color:#70503e;font-size:15px;margin:16px 0 6px;overflow-wrap:anywhere}
+.day{display:flex;align-items:center;border-bottom:1px dashed #40251e42;gap:8px}
+.day .slot{flex:1;min-width:0;justify-content:start;padding:8px 0;text-align:left;min-height:56px;overflow-wrap:anywhere}
+.slot time{flex:none;width:68px;font-size:15px}
+.slot time.today{color:var(--red);text-decoration:underline;text-underline-offset:4px}
+.slot img{width:36px;height:36px;flex:none}
+.slot .empty{color:#795641;font-weight:500}
+.remove{width:44px;font-size:21px}
+#weekActions{justify-content:space-around;margin-top:20px;flex-wrap:wrap}
+#cancel{width:100%;margin-top:12px}
+#groceries h3{font:750 20px var(--serif);margin:20px 0 6px;overflow-wrap:anywhere}
+#groceries label{display:flex;align-items:center;gap:10px;min-height:44px;border-bottom:1px dashed #40251e32;overflow-wrap:anywhere}
+#groceries input{width:20px;height:20px;accent-color:#55713d;flex:none}
+#groceries input:checked+span{text-decoration:line-through;color:#786755}
+@media(max-width:600px){
+  nav{gap:8px}
+  #browse{width:44px;padding:0}
+  #browse span{display:none}
+  #browse svg{width:21px;height:21px}
+  #add{flex:1 0 100%}
+  .actions{gap:6px;margin-bottom:0}
+}
+@media(max-width:380px){
+  header{padding-inline:2vw}
+  .brand{font-size:17px}
+  #week{padding:0 8px;gap:4px}
+  .range{font-size:15px;gap:0}
 }

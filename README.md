@@ -2,6 +2,16 @@
 
 A dinner wheel and shared cookbook for two. Spin for dinner, check off ingredients, or open **Our cookbook** to browse dishes and switch meals on or off. Every included meal gets an equal chance on each spin, so repeats are possible.
 
+## Plan the week
+
+- Tap or click the wheel itself (or focus it and press Enter or Space) and choose **Add to week** or **Spin again**. You can also open a meal in the cookbook and add it directly.
+- Open **My week** to see Monday through Sunday. Use the arrows to change weeks. Tap an empty day to spin specifically for that day. Re-spinning keeps the chosen day.
+- Pick an occupied day when adding a dinner to replace it, or use **×** beside a dinner to remove it. Both ask for confirmation. Turning a meal off on the wheel leaves scheduled dinners intact.
+- Tap a planned dinner to jump to its ingredients in **Prep list**. Each date has its own checkmarks, separate from the cookbook. Removing or replacing a dinner clears its prep progress.
+- **Copy week** copies a text menu. **Copy list** includes all ingredients grouped by day. Paste either into a message to share it.
+
+Plans are saved per browser on this site. They do not sync between devices. Clearing site data also clears saved plans.
+
 ## Publish on GitHub Pages
 
 1. Push the site files to the root of the `main` branch of `Milkman3407/WhatsForDinner`.
