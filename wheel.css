@@ -1,0 +1,22 @@
+.dinner-wheel {
+  display: block;
+  width: 100%;
+  height: 100%;
+  user-select: none;
+  pointer-events: none;
+  filter: drop-shadow(0 5px 2px rgb(84 44 18 / 12%));
+}
+
+.dinner-label {
+  font-family: 'Fraunces', Georgia, serif;
+  font-weight: 750;
+  text-anchor: middle;
+  fill: #40251e;
+  stroke: none;
+}
+
+.dinner-winner {
+  fill: #ffe894;
+  stroke: #bc3825;
+  stroke-width: 5;
+}

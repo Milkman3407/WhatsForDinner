@@ -1,0 +1,86 @@
+[
+  {
+    "id": "pizza",
+    "art": "pizza.svg",
+    "name": "Pizza",
+    "emoji": "🍕",
+    "ingredients": ["1 ball pizza dough (12 oz)", "½ cup pizza sauce", "1 cup shredded mozzarella", "16 pepperoni slices", "1 tsp olive oil"]
+  },
+  {
+    "id": "tacos",
+    "art": "tacos.svg",
+    "name": "Tacos",
+    "emoji": "🌮",
+    "ingredients": ["6 small corn tortillas", "½ lb ground beef", "1 tbsp taco seasoning", "½ cup shredded lettuce", "½ cup pico de gallo", "¼ cup grated cheddar", "1 lime"]
+  },
+  {
+    "id": "burgers",
+    "art": "burgers.svg",
+    "name": "Burgers",
+    "emoji": "🍔",
+    "ingredients": ["2 burger buns", "½ lb ground beef", "2 slices cheddar", "2 lettuce leaves", "2 tomato slices", "4 dill pickle slices", "2 tbsp burger sauce"]
+  },
+  {
+    "id": "sushi",
+    "art": "sushi.svg",
+    "name": "Sushi",
+    "emoji": "🍣",
+    "ingredients": ["1 cup uncooked sushi rice", "2 tbsp seasoned rice vinegar", "4 nori sheets", "6 oz cooked shrimp", "1 avocado", "½ cucumber", "2 tbsp soy sauce"]
+  },
+  {
+    "id": "spaghetti",
+    "art": "spaghetti.svg",
+    "name": "Spaghetti",
+    "emoji": "🍝",
+    "ingredients": ["6 oz dry spaghetti", "1½ cups marinara sauce", "8 small meatballs", "¼ cup grated Parmesan", "6 fresh basil leaves"]
+  },
+  {
+    "id": "ramen",
+    "art": "ramen.svg",
+    "name": "Ramen",
+    "emoji": "🍜",
+    "ingredients": ["2 bundles ramen noodles", "4 cups chicken broth", "2 eggs", "2 baby bok choy", "4 oz shiitake mushrooms", "2 scallions", "1 tbsp soy sauce", "1 tsp sesame oil"]
+  },
+  {
+    "id": "chicken",
+    "art": "chicken.svg",
+    "name": "Chicken",
+    "emoji": "🍗",
+    "ingredients": ["4 chicken drumsticks", "1 lb baby potatoes", "2 tbsp olive oil", "1 tsp smoked paprika", "2 garlic cloves", "½ tsp salt", "1 lemon"]
+  },
+  {
+    "id": "salad",
+    "art": "salad.svg",
+    "name": "Salad",
+    "emoji": "🥗",
+    "ingredients": ["1 romaine heart", "1 can chickpeas (15 oz)", "1 cup cherry tomatoes", "1 cucumber", "½ cup crumbled feta", "¼ cup sliced red onion", "3 tbsp vinaigrette"]
+  },
+  {
+    "id": "dumplings",
+    "art": "dumplings.svg",
+    "name": "Dumplings",
+    "emoji": "🥟",
+    "ingredients": ["16 frozen pork dumplings", "1 tbsp vegetable oil", "2 cups shredded cabbage", "2 tbsp soy sauce", "1 tbsp rice vinegar", "1 tsp chili crisp"]
+  },
+  {
+    "id": "curry",
+    "art": "curry.svg",
+    "name": "Curry",
+    "emoji": "🍛",
+    "ingredients": ["¾ cup uncooked jasmine rice", "1 can chickpeas (15 oz)", "1 cup coconut milk", "2 tbsp red curry paste", "1 red bell pepper", "2 cups baby spinach", "½ lime"]
+  },
+  {
+    "id": "hotdogs",
+    "art": "hotdogs.svg",
+    "name": "Hot dogs",
+    "emoji": "🌭",
+    "ingredients": ["4 hot dogs", "4 hot dog buns", "2 tbsp yellow mustard", "2 tbsp ketchup", "¼ cup sweet relish", "¼ cup diced onion"]
+  },
+  {
+    "id": "pancakes",
+    "art": "pancakes.svg",
+    "name": "Pancakes",
+    "emoji": "🥞",
+    "ingredients": ["1 cup all-purpose flour", "2 tsp baking powder", "1 tbsp sugar", "¼ tsp salt", "¾ cup milk", "1 egg", "2 tbsp melted butter", "¼ cup maple syrup", "½ cup blueberries"]
+  }
+]
